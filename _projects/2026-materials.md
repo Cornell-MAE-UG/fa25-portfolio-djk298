@@ -35,7 +35,7 @@ image: /assets/images/materials/improved-deformation.png
 </div>
 
 <figure class="fig">
-  <img src="{{ "/assets/images/materials/hand-calcs.jpg" | relative_url }}" alt="Hand calculations for the baseline torque wrench">
+  <img src="{{ "/assets/images/materials/hand-calcs.png" | relative_url }}" alt="Hand calculations for the baseline torque wrench">
   <figcaption>Hand calculations for the baseline design</figcaption>
 </figure>
 <div class="fig-row">
