@@ -3,29 +3,10 @@ layout: project
 title: Modeling a Torque Wrench
 description: Utilizing Mechanics of Materials to analyze & design a torque wrench
 technologies: [Materials]
-image: /assets/images/materials/improved-def.png
+image: /assets/images/materials/improved-deformation.png
 ---
 
-<style>
-  .proj-hero { background: #10243e; color: #fff; border-bottom: 8px solid #e4572e; padding: 3rem 2rem 2rem; margin-bottom: 2rem; }
-  .proj-hero h1 { font-family: 'Merriweather', serif; font-size: 2.4rem; line-height: 1.2; margin: 0 0 0.8rem; color: #fff; }
-  .proj-hero p { margin: 0; line-height: 1.7; max-width: 60ch; color: #dce6f2; }
-  .section-label { font-family: 'Merriweather', serif; font-size: 1.25rem; color: #10243e; border-bottom: 2px solid #e4572e; padding-bottom: 0.3rem; margin: 2.5rem 0 1rem; }
-  .sub-label { font-size: 1.05rem; color: #10243e; margin: 1.5rem 0 0.5rem; }
-  .highlight-box { background: #eaf1f8; color: #10243e; border-left: 5px solid #10243e; padding: 1.2rem 1.5rem; margin: 1rem 0; line-height: 2.2; text-align: center; overflow-x: auto; }
-  .result-table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
-  .table-wrap { overflow-x: auto; }
-  .result-table th, .result-table td { padding: 0.55rem 0.8rem; border-bottom: 1px solid #d3dce6; text-align: left; }
-  .result-table th { background: #10243e; color: #fff; font-weight: 600; }
-  .result-table td:not(:first-child), .result-table th:not(:first-child) { text-align: right; }
-  .fig { margin: 1.2rem 0; text-align: center; }
-  .fig img { max-width: 100%; border: 1px solid #d3dce6; }
-  .fig figcaption { font-size: 0.9rem; color: #4a5a6c; margin-top: 0.4rem; }
-  .fig-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; }
-  .download-btn { display: inline-block; margin-top: 1.5rem; padding: 0.7rem 1.4rem; background: #b63a17; color: #fff; border-radius: 4px; font-weight: 600; text-decoration: none; }
-  .download-btn:hover, .download-btn:focus { background: #10243e; color: #fff; }
-  @media (max-width: 600px) { .proj-hero h1 { font-size: 1.8rem; } }
-</style>
+<style> .proj-hero { background: #eef1f4; color: #1f2933; border-left: 6px solid #3a6ea5; padding: 3rem 2rem 2rem; margin-bottom: 2rem; } .proj-hero h1 { font-family: 'Merriweather', serif; font-size: 2.4rem; line-height: 1.2; margin: 0 0 0.8rem; color: #1f2933; } .proj-hero p { margin: 0; line-height: 1.7; max-width: 60ch; color: #4b5563; } .section-label { font-family: 'Merriweather', serif; font-size: 1.25rem; color: #1f2933; border-bottom: 1px solid #c9d1da; padding-bottom: 0.3rem; margin: 2.5rem 0 1rem; } .sub-label { font-size: 1.05rem; color: #3a6ea5; margin: 1.5rem 0 0.5rem; } .highlight-box { background: #f6f8fa; color: #1f2933; border: 1px solid #dde3ea; padding: 1.2rem 1.5rem; margin: 1rem 0; line-height: 2.2; text-align: center; overflow-x: auto; } .result-table { width: 100%; border-collapse: collapse; margin: 1rem 0; } .table-wrap { overflow-x: auto; } .result-table th, .result-table td { padding: 0.55rem 0.8rem; border-bottom: 1px solid #e3e8ee; text-align: left; } .result-table th { background: #f6f8fa; color: #1f2933; font-weight: 600; border-bottom: 2px solid #c9d1da; } .result-table td:not(:first-child), .result-table th:not(:first-child) { text-align: right; } .fig { margin: 1.2rem 0; text-align: center; } .fig img { max-width: 100%; border: 1px solid #e3e8ee; } .fig figcaption { font-size: 0.9rem; color: #6b7280; margin-top: 0.4rem; } .fig-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; } .download-btn { display: inline-block; margin-top: 1.5rem; padding: 0.7rem 1.4rem; background: #3a6ea5; color: #fff; border-radius: 4px; font-weight: 600; text-decoration: none; } .download-btn:hover, .download-btn:focus { background: #1f2933; color: #fff; } @media (max-width: 600px) { .proj-hero h1 { font-size: 1.8rem; } } </style>
 
 <a class="back-arrow" href="{{ "/projects/" | relative_url }}">← Back to Projects</a>
 
@@ -137,7 +118,7 @@ image: /assets/images/materials/improved-def.png
     <figcaption>38.4 ksi peak stress</figcaption>
   </figure>
   <figure class="fig">
-    <img src="{{ "/assets/images/materials/improved-def.png" | relative_url }}" alt="FEM total deformation of the improved design">
+    <img src="{{ "/assets/images/materials/improved-deformation.png" | relative_url }}" alt="FEM total deformation of the improved design">
     <figcaption>1.13 in tip deflection</figcaption>
   </figure>
 </div>
