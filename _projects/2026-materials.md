@@ -12,7 +12,7 @@ image: /assets/images/materials/improved-deformation.png
 
 <div class="proj-hero">
   <h1>Modeling a Torque Wrench</h1>
-  <p>A mechanics of materials group project with Bridget McAvoy and Isaac Khan. We analyzed a baseline torque wrench by hand and with FEM, then redesigned it to be lighter and cheaper while staying safe under a 600 in·lbf torque.</p>
+  <p>A mechanics of materials group project with Bridget McAvoy and Isaac Kahn. We analyzed a baseline torque wrench by hand and with FEM, then redesigned it to be lighter and cheaper while staying safe under a 600 in·lbf torque.</p>
 </div>
 
 <h2 class="section-label">The baseline design</h2>
