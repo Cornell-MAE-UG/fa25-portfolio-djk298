@@ -14,7 +14,6 @@ image: /assets/images/boeing.jpg
   <p class="essay-kind">An essay on engineering ethics</p>
   <h1>Ethics and Outside Pressure: The Boeing 737 MAX</h1>
   <p class="essay-dek">How competition, cost targets and schedule pressure pushed a safety-critical system past the people responsible for checking it, and what engineers can learn from the two crashes that followed.</p>
-  <p class="essay-meta">About a 9 minute read</p>
 </div>
 
 <article class="essay">
