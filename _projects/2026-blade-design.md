@@ -42,6 +42,6 @@ image: /assets/images/blade-design/blade.png
 </figure>
 
 <h2>My contribution</h2>
-<p><span class="todo">[I helped build our blade model in MATLAB and designed our expiremental procedure with Montse. I focused primarily on the analysis and discussion of the data and plotted the power curves gained from our data. I explored different ways we could mitigate the issues faced in lab in the future and kept notes on each of our testing sessions.]</span></p>
+<p>I helped build our blade model in MATLAB and designed our expiremental procedure with Montse. I focused primarily on the analysis and discussion of the data and plotted the power curves gained from our data. I explored different ways we could mitigate the issues faced in lab in the future and kept notes on each of our testing sessions.</p>
 
 </article>
