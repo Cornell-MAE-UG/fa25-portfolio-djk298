@@ -3,7 +3,7 @@ layout: project
 title: Wind Turbine Blade Design
 description: Designing, modeling and wind tunnel testing a three-blade small wind turbine rotor
 technologies: [Blade Element Theory, MATLAB, CAD, Wind Tunnel Testing, LabVIEW]
-image: /assets/images/blade.png
+image: /assets/images/blade-design/blade.png
 ---
 
 <style> .essay-hero { background: #eef1f4; color: #1f2933; border-left: 6px solid #3a6ea5; padding: 3rem 2rem 2.2rem; margin-bottom: 2.5rem; } .essay-kind { font-family: 'Merriweather', serif; font-style: italic; color: #3a6ea5; margin: 0 0 0.9rem; font-size: 1rem; } .essay-hero h1 { font-family: 'Merriweather', serif; font-size: 2.4rem; line-height: 1.2; margin: 0 0 1rem; color: #1f2933; } .essay-dek { margin: 0; line-height: 1.7; max-width: 58ch; color: #4b5563; font-size: 1.05rem; } .essay-meta { margin: 1.4rem 0 0; font-size: 0.9rem; color: #6b7280; } .essay { max-width: 66ch; margin: 0 auto; font-family: 'Merriweather', Georgia, 'Times New Roman', serif; color: #1f2933; } .essay p { line-height: 1.9; margin: 0 0 1.3rem; font-size: 1.02rem; } .essay h2 { font-family: 'Merriweather', serif; font-size: 1.3rem; color: #1f2933; margin: 3rem 0 1.1rem; padding-left: 0.8rem; border-left: 3px solid #3a6ea5; line-height: 1.3; } .essay figure { margin: 2rem 0; } .essay figure img { display: block; width: 100%; height: auto; border: 1px solid #dde3ea; } .essay figcaption { margin-top: 0.6rem; font-size: 0.88rem; line-height: 1.6; color: #6b7280; } .essay math[display="block"] { margin: 0 0 1.3rem; font-size: 1.1rem; overflow-x: auto; } .todo { background: #fff6d6; border: 1px dashed #b58900; padding: 0.1rem 0.35rem; } .photo-slot { border: 2px dashed #b58900; background: #fff6d6; padding: 3rem 1.5rem; text-align: center; } @media (max-width: 600px) { .essay-hero h1 { font-size: 1.8rem; } .essay p { font-size: 1rem; } } </style>
@@ -28,7 +28,7 @@ image: /assets/images/blade.png
 <p>Here <math><mi>Ω</mi></math> is rotor speed, <math><mi>R</mi></math> is rotor radius and <math><msub><mi>U</mi><mi>∞</mi></msub></math> is wind speed. Using a MATLAB model based on blade element theory, we tapered the blade from a wide, stronger root to a narrow tip and twisted it so every section met the airflow at the same angle. The main tradeoff was that angle. The most efficient value, about 5°, pushed predicted power past the 2&nbsp;W limit, so we reduced it to 2°, giving a prediction of 1.95&nbsp;W at 1423&nbsp;RPM.</p>
 
 <figure>
-<img src="{{ "/assets/images/blade-cad.png" | relative_url }}" alt="Two CAD views of the tapered, twisted blade attached to its hub">
+<img src="{{ "/assets/images/blade-design/blade-cad.png" | relative_url }}" alt="Two CAD views of the tapered, twisted blade attached to its hub">
 <figcaption>Final CAD model: 152.4&nbsp;mm (6&nbsp;in) blade, shown along its length (left) and end-on to show the twist (right).</figcaption>
 </figure>
 
@@ -37,7 +37,7 @@ image: /assets/images/blade.png
 
 
 <figure>
-<img src="{{ "/assets/images/blade-graph.png" | relative_url }}" alt="Plot of power against tip-speed ratio: measured points peak at 0.533 watts at a ratio of 6.4, far below the predicted 1.95 watts at a ratio of 5">
+<img src="{{ "/assets/images/blade-design/blade-graph.png" | relative_url }}" alt="Plot of power against tip-speed ratio: measured points peak at 0.533 watts at a ratio of 6.4, far below the predicted 1.95 watts at a ratio of 5">
 <figcaption>Measured power at 5.3&nbsp;m/s (blue, peak in gold) against the predicted design point (red).</figcaption>
 </figure>
 
